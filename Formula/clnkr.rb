@@ -1,8 +1,8 @@
 class Clnkr < Formula
   desc "Minimal coding agent CLI"
   homepage "https://github.com/clnkr-ai/clnkr"
-  url "https://github.com/clnkr-ai/clnkr/archive/refs/tags/0.3.16.tar.gz"
-  sha256 "0fc252f2750168b35c94b0d521f9f67a90922d33797bb27613b2ae3929aca88d"
+  url "https://github.com/clnkr-ai/clnkr/archive/refs/tags/0.3.17.tar.gz"
+  sha256 "b64837c78fb54e32580a19283d67aae686eb5ae30e576d726b86829c8ded7bcc"
   license "MIT"
 
   depends_on "go" => :build
