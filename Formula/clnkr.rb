@@ -3,7 +3,7 @@ class Clnkr < Formula
   homepage "https://github.com/clnkr-ai/clnkr"
   url "https://github.com/clnkr-ai/clnkr/archive/refs/tags/0.3.18.tar.gz"
   sha256 "ec1e2e32efc2d0dc7010598566b023f6292085429e79f48ca235a4f30b4fcf08"
-  license "MIT"
+  license "Apache-2.0"
 
   depends_on "go" => :build
 
